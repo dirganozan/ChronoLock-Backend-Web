@@ -56,4 +56,4 @@ Two relational tables store user accounts and time capsules:
 
 ## 👨‍💻 Developer
 
-**Dırgan Özan** — [GitHub](https://github.com/dirganozan) · [Portfolio](https://dirganozan-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/d%C4%B1rgan-%C3%B6zan-45082435b)
+**Dırgan Özan** — [GitHub](https://github.com/dirganozan) · [Portfolio](https://dirganozan-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/dirganozan)
